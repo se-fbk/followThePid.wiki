@@ -1,7 +1,7 @@
 # Welcome to the followThePid wiki!
 
 **followThePid** is a Python library designed to **monitor CPU usage and energy consumption** of a running process identified by its PID.
-It integrates with** hardware power interfaces** such as **Intel RAPL** (on Linux) and **powermetrics** (on macOS) to provide accurate, per-sample energy readings.
+It integrates with ** hardware power interfaces** such as **Intel RAPL** (on Linux) and **powermetrics** (on macOS) to provide accurate, per-sample energy readings.
 
 It aims to provide a lightweight, scriptable way to observe the energy footprint of code execution — ideal for profiling, benchmarking, and energy-aware research.
 
