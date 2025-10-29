@@ -5,7 +5,7 @@ It integrates with** hardware power interfaces** such as **Intel RAPL** (on Linu
 
 It aims to provide a lightweight, scriptable way to observe the energy footprint of code execution — ideal for profiling, benchmarking, and energy-aware research.
 
-## Overview
+# Overview
 
 When you run: 
 ```python
@@ -80,7 +80,7 @@ Limitations:
 Despite these, the approach is sufficient for relative energy comparison between runs or code variants.
 
 # References
-[Intel RAPL Interface Documentation](https://web.eece.maine.edu/~vweaver/projects/rapl/)
-[Apple powermetrics Guide](https://www.unix.com/man_page/osx/1/powermetrics/)
-[psutil Documentation](https://psutil.readthedocs.io/en/latest/)
+* [Intel RAPL Interface Documentation](https://web.eece.maine.edu/~vweaver/projects/rapl/)
+* [Apple powermetrics Guide](https://www.unix.com/man_page/osx/1/powermetrics/)
+* [psutil Documentation](https://psutil.readthedocs.io/en/latest/)
 
